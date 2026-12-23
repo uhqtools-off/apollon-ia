@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "activeId": "key-fb346e677a6f",
+  "keys": [
+    {
+      "id": "key-fb346e677a6f",
+      "name": "Apollon UNCENSORED 1.0",
+      "provider": "deadcow",
+      "apiKey": "dc_live_GgyChHphPsECYJ384SEH6VFfRp5zI4JC",
+      "model": "deadcow-v6",
+      "imageModel": "",
+      "baseUrl": "https://deadcow-ai.lol/v1",
+      "createdAt": "2026-12-16T10:18:30Z",
+      "updatedAt": "2026-12-23T00:34:11Z"
+    },
+    {
+      "id": "key-d6cf69d3f99f",
+      "name": "Apollon CENSORED",
+      "provider": "groq",
+      "apiKey": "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",
+      "model": "openai/gpt-oss-120b",
+      "imageModel": "",
+      "baseUrl": "https://api.groq.com/openai/v1",
+      "createdAt": "2026-12-22T08:45:51Z",
+      "updatedAt": "2026-12-23T00:35:20Z"
+    }
+  ]
+}
