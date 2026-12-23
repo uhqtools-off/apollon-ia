@@ -1,0 +1,159 @@
+{
+  "version": 1,
+  "providers": [
+    {
+      "id": "openai",
+      "label": "OpenAI",
+      "protocol": "openai",
+      "baseUrl": "https://api.openai.com/v1",
+      "defaultModel": "gpt-6.3-astra",
+      "models": ["gpt-6.3-astra", "gpt-6.2-sol", "gpt-6-luna"],
+      "defaultImageModel": "gpt-image-2.6-flare",
+      "imageModels": ["gpt-image-2.6-flare", "gpt-image-2.6-sunburst", "gpt-image-2.5-flare", "gpt-image-2.5-sunburst"],
+      "keyPlaceholder": "sk-...",
+      "docsUrl": "https://platform.openai.com/api-keys",
+      "tagline": "GPT-6.3 Astra · GPT-6.2 Sol"
+    },
+    {
+      "id": "anthropic",
+      "label": "Anthropic",
+      "protocol": "anthropic",
+      "baseUrl": "https://api.anthropic.com/v1",
+      "defaultModel": "claude-opus-5-5",
+      "models": ["claude-opus-5-5", "claude-fable-5-2", "claude-sonnet-5-5", "claude-haiku-5-5"],
+      "defaultImageModel": "",
+      "imageModels": [],
+      "keyPlaceholder": "sk-ant-...",
+      "docsUrl": "https://console.anthropic.com/settings/keys",
+      "tagline": "Claude Opus 5.5 · Fable 5.2 · Sonnet 5.5"
+    },
+    {
+      "id": "gemini",
+      "label": "Google Gemini",
+      "protocol": "gemini",
+      "baseUrl": "https://generativelanguage.googleapis.com/v1beta",
+      "defaultModel": "gemini-4-neon",
+      "models": ["gemini-4-neon", "gemini-4-carbon", "gemini-4-hydrogen"],
+      "defaultImageModel": "gemini-nano-banana-2.1",
+      "imageModels": ["gemini-nano-banana-2.1", "gemini-3-pro-image", "gemini-3.1-flash-image", "gemini-3.1-flash-lite-image"],
+      "keyPlaceholder": "AIza...",
+      "docsUrl": "https://aistudio.google.com/apikey",
+      "tagline": "Gemini 4 Neon · Carbon · Hydrogen"
+    },
+    {
+      "id": "baseten",
+      "label": "Baseten",
+      "protocol": "openai",
+      "baseUrl": "https://inference.baseten.co/v1",
+      "defaultModel": "zai-org/GLM-5.3",
+      "models": [
+        "zai-org/GLM-5.3",
+        "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+        "moonshotai/Kimi-K3.1-Pro",
+        "openai/gpt-oss-120b"
+      ],
+      "defaultImageModel": "",
+      "imageModels": [],
+      "keyPlaceholder": "baseten_...",
+      "docsUrl": "https://app.baseten.co/model-apis/create",
+      "tagline": "GLM · DeepSeek · Kimi · Modèles ouverts"
+    },
+    {
+      "id": "mistral",
+      "label": "Mistral AI",
+      "protocol": "openai",
+      "baseUrl": "https://api.mistral.ai/v1",
+      "defaultModel": "mistral-large-4",
+      "models": ["mistral-large-4", "mistral-large-latest", "mistral-small-latest"],
+      "defaultImageModel": "",
+      "imageModels": [],
+      "keyPlaceholder": "Clé API Mistral",
+      "docsUrl": "https://console.mistral.ai/api-keys",
+      "tagline": "Mistral Large 4 · Small"
+    },
+    {
+      "id": "groq",
+      "label": "Groq",
+      "protocol": "openai",
+      "baseUrl": "https://api.groq.com/openai/v1",
+      "defaultModel": "openai/gpt-oss-120b",
+      "models": [
+        "openai/gpt-oss-120b",
+        "openai/gpt-oss-20b",
+        "qwen/qwen3.8-27b",
+        "llama-3.3-70b-versatile"
+      ],
+      "defaultImageModel": "",
+      "imageModels": [],
+      "keyPlaceholder": "gsk_...",
+      "docsUrl": "https://console.groq.com/keys",
+      "tagline": "GPT-OSS · Qwen · Llama"
+    },
+    {
+      "id": "deepseek",
+      "label": "DeepSeek",
+      "protocol": "openai",
+      "baseUrl": "https://api.deepseek.com/v1",
+      "defaultModel": "deepseek-flash",
+      "models": ["deepseek-flash", "deepseek-v4-pro"],
+      "defaultImageModel": "",
+      "imageModels": [],
+      "keyPlaceholder": "sk-...",
+      "docsUrl": "https://platform.deepseek.com/api_keys",
+      "tagline": "DeepSeek V4.1 Flash · V4 Pro"
+    },
+    {
+      "id": "openrouter",
+      "label": "OpenRouter",
+      "protocol": "openai",
+      "baseUrl": "https://openrouter.ai/api/v1",
+      "defaultModel": "anthropic/claude-sonnet-5.5",
+      "models": [
+        "anthropic/claude-sonnet-5.5",
+        "anthropic/claude-fable-5.2",
+        "openai/gpt-6.3-astra",
+        "google/gemini-4-neon",
+        "deepseek/deepseek-v4.1-flash-1214"
+      ],
+      "defaultImageModel": "google/gemini-3.1-flash-image",
+      "imageModels": ["google/gemini-3.1-flash-image", "google/gemini-nano-banana-3", "bytedance-seed/seedream-4.5"],
+      "keyPlaceholder": "sk-or-v1-...",
+      "docsUrl": "https://openrouter.ai/keys",
+      "tagline": "Un seul accès, tous les modèles"
+    },
+    {
+      "id": "deadcow",
+      "label": "DeadCow AI",
+      "protocol": "openai",
+      "baseUrl": "https://deadcow-ai.lol/v1",
+      "defaultModel": "deadcow-flash",
+      "models": [
+        "deadcow-flash",
+        "deadcow-v10",
+        "deadcow-v9",
+        "deadcow-v8",
+        "deadcow-v7",
+        "deadcow-v6",
+        "deadcow-v5"
+      ],
+      "defaultImageModel": "",
+      "imageModels": [],
+      "keyPlaceholder": "dc_live_...",
+      "docsUrl": "https://deadcow-ai.lol/api",
+      "tagline": "DeadCow Flash · v10 · v9"
+    },
+    {
+      "id": "custom",
+      "label": "Compatible OpenAI",
+      "protocol": "openai",
+      "baseUrl": "",
+      "defaultModel": "",
+      "models": [],
+      "defaultImageModel": "",
+      "imageModels": [],
+      "keyPlaceholder": "Clé de votre endpoint",
+      "docsUrl": "",
+      "tagline": "Ollama, LM Studio, vLLM, proxy…"
+    }
+  ]
+}
