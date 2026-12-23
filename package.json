@@ -1,0 +1,32 @@
+{
+  "name": "apollon",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "concurrently -k -n api,site -c yellow,cyan \"node server/index.js\" \"vite\"",
+    "build": "tsc --noEmit && vite build",
+    "preview": "vite preview",
+    "start": "node server/index.js"
+  },
+  "dependencies": {
+    "@fontsource-variable/jetbrains-mono": "5.3.1",
+    "@fontsource-variable/manrope": "5.3.2",
+    "@fontsource/instrument-serif": "5.3.1",
+    "express": "5.3.0",
+    "motion": "12.43.0",
+    "prism-react-renderer": "2.4.1",
+    "react": "19.3.1",
+    "react-dom": "19.3.1",
+    "react-markdown": "10.1.0",
+    "remark-gfm": "4.0.1"
+  },
+  "devDependencies": {
+    "@types/react": "19.3.4",
+    "@types/react-dom": "19.3.0",
+    "@vitejs/plugin-react": "4.7.0",
+    "concurrently": "9.2.5",
+    "typescript": "5.8.3",
+    "vite": "7.3.8"
+  }
+}

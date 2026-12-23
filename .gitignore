@@ -1,0 +1,16 @@
+node_modules/
+dist/
+data/api-keys.json
+data/api-keys.json.tmp
+data/*.corrupt-*.json
+data/*.bak
+data/settings.json
+data/settings.json.tmp
+data/popup-image.*
+data/.popup-image.*
+__pycache__/
+*.pyc
+.env
+.env.*
+.DS_Store
+Thumbs.db
