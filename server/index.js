@@ -19,7 +19,7 @@ import {
 
 const app = express();
 const PORT = Number(process.env.PORT) || 8788;
-const HOST = '127.0.0.1';
+const HOST = '0.0.0.0';
 const MAX_IMAGE_PROMPT = 4000;
 
 app.disable('x-powered-by');
